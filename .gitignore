@@ -1,1 +1,21 @@
+# Внешние данные и архивы
 cu_data.zip
+data/
+splits/
+
+# Обученные модели и результаты
+artifacts/
+*.pt
+
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Секреты и IDE
+.env
+.idea/
+.vscode/
